@@ -1,0 +1,16 @@
+{
+  "name": "dmt75456-yarn-no-build-probe",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Probe app for DMT-75456: yarn project, Node 20, no build script",
+  "main": "server.js",
+  "engines": {
+    "node": "20.x"
+  },
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "4.21.2"
+  }
+}
